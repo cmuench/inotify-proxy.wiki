@@ -1,3 +1,4 @@
+```bash
 #!/bin/bash
 
 ## Description: Run inotify-proxy to recognize file system changes if NFS is used.
@@ -35,3 +36,4 @@ fi
 
 cd /var/www/html;
 ${INOTIFY} "$@"
+```
