@@ -1,0 +1,7 @@
+- Download compiled application on release page: https://github.com/cmuench/inotify-proxy/releases
+- Extract the zip/tarball.
+- Run `./inotify-proxy` binary.
+
+== ddev Setup
+
+link:ddev-inotify-Command[ddev-inotify-Command]
